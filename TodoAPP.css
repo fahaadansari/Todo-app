@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; 
+    justify-content: flex-start;
+    align-items: center;
+    padding: 60px 20px;
+    
+    background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+  background-color: #4b627d;
+}
+
+
+#input {
+    width: 100%;
+    max-width: 450px;
+    height: 52px;
+    padding: 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #0f172a;
+    background: #ffffff;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    outline: none;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    transition: all 0.25s ease;
+    margin-bottom: 12px;
+}
+
+#input::placeholder {
+    color: #94a3b8;
+}
+
+#input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.25);
+}
+
+
+#button {
+    width: 100%;
+    max-width: 450px;
+    height: 48px;
+    background: #6366f1;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px -4px rgba(99, 102, 241, 0.4);
+    transition: all 0.2s ease;
+    margin-bottom: 28px;
+}
+
+#button:hover {
+    background: #4f46e5;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px -4px rgba(99, 102, 241, 0.5);
+}
+
+#button:active {
+    transform: translateY(0);
+}
+
+
+br {
+    display: none;
+}
+
+
+#myList {
+    width: 100%;
+    max-width: 450px;
+    list-style: none;
+    font-size: 14px;
+    color: #18191a;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+}
+
+
+#myList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(30, 41, 59, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 14px 18px;
+    color: #f1f5f9;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    word-break: break-word;
+    transition: all 0.2s ease;
+}
+
+#myList li:hover {
+    border-color: rgba(99, 102, 241, 0.4);
+    transform: translateY(-2px);
+}
+
+
+#myList li button {
+    background: rgba(239, 68, 68, 0.15);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 12px;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+}
+
+#myList li button:hover {
+    background: #ef4444;
+    color: #ffffff;
+    border-color: #ef4444;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
